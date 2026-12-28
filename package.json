@@ -1,7 +1,7 @@
 {
-    "name": "prince-mdx",
+    "name": "carl-mdx",
     "version": "4.6.0",
-    "description": "Prince Mdx is a powerful and user-friendly WhatsApp multi-device bot built with Baileys. \ud83e\udd16",
+    "description": "Carl Mdx is a powerful and user-friendly WhatsApp multi-device bot built with Baileys. \ud83e\udd16",
     "author": "Prince Tech",
     "license": "MIT",
     "engines": {
@@ -11,9 +11,9 @@
     "scripts": {
         "start": "node scripts/start.js",
         "postinstall": "node scripts/patch-baileys-self-group-retry.js",
-        "start:pm2": "pm2 start scripts/start.js --deep-monitoring --attach --name prince-mdx",
-        "stop": "pm2 stop prince-mdx",
-        "restart": "pm2 restart prince-mdx && pm2 logs",
+        "start:pm2": "pm2 start scripts/start.js --deep-monitoring --attach --name carl-mdx",
+        "stop": "pm2 stop carl-mdx",
+        "restart": "pm2 restart carl-mdx && pm2 logs",
         "stash": "git stash && git stash drop"
     },
     "dependencies": {
